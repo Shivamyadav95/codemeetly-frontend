@@ -1153,3 +1153,15 @@ body:not(.dark) .meeting-title {
     width: 100%;
     height: 100%;
   }
+
+  a svg {
+    font-size: 20px;
+    color: #9ca3af;
+    margin: 0 6px;
+    transition: 0.3s;
+  }
+  
+  a svg:hover {
+    color: #6366f1;
+    transform: scale(1.2);
+  }
